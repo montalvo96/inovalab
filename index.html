@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Inovalab · Análisis para tu bienestar</title>
-<meta name="description" content="Análisis clínicos y ultrasonido en Ticul, Oxkutzcab y Peto, con servicio a domicilio en Yucatán. Ciencia, tecnología y trato humano para que cuidar tu salud se sienta mejor.">
+<meta name="description" content="Análisis clínicos y ultrasonido en Ticul y Oxkutzcab, con servicio a domicilio en Yucatán. Ciencia, tecnología y trato humano para que cuidar tu salud se sienta mejor.">
 <link rel="icon" href="assets/inovalab-logo.png">
 <link rel="preload" as="image" href="assets/inovalab-corazon.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -103,11 +103,11 @@
   @keyframes morph{50%{border-radius:58% 42% 55% 45%/42% 58% 42% 58%}}
   .sticker{position:absolute;background:#fff;border:2px solid var(--navy);border-radius:20px;padding:.75rem 1rem;box-shadow:0 5px 0 var(--navy);font-weight:600;font-size:.85rem;line-height:1.25;display:flex;gap:.6rem;align-items:center}
   .sticker b{font-family:"Cooper Lt BT";font-size:1.5rem;font-weight:400;color:var(--magenta);line-height:1}
-  .sticker--a{left:-8%;bottom:-4%;transform:rotate(-6deg);animation:float 6s ease-in-out infinite}
+  .sticker--a{right:-3%;top:3%;transform:rotate(5deg);animation:float 6s ease-in-out infinite}
   .sticker--b{right:-3%;top:4%;transform:rotate(5deg);animation:float 7s ease-in-out infinite reverse}
-  .sticker--c{left:-12%;top:20%;transform:rotate(-4deg);animation:float 6.5s ease-in-out infinite;animation-delay:-2s}
+  .sticker--c{left:-3%;top:3%;transform:rotate(-4deg);animation:float 6.5s ease-in-out infinite;animation-delay:-2s}
   @keyframes float{50%{translate:0 -10px}}
-  .badge-spin{position:absolute;right:1%;bottom:-3%;width:110px;height:110px;animation:spin 18s linear infinite}
+  .badge-spin{position:absolute;left:50%;margin-left:-55px;bottom:-6%;width:110px;height:110px;animation:spin 18s linear infinite}
   @keyframes spin{to{rotate:360deg}}
 
   .draw path{stroke-dasharray:var(--len,600);stroke-dashoffset:var(--len,600);animation:draw 2.4s ease forwards}
@@ -229,7 +229,7 @@
   .loc__head h2 span{color:var(--magenta)}
   .loc__head p{max-width:400px;color:#103587}
   .loc__head .call{margin-top:.8rem;color:var(--navy)}
-  .loc__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+  .loc__grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
   .town{background:#fff;border:2px solid var(--navy);border-radius:var(--radius);padding:1.5rem;display:flex;flex-direction:column;gap:1rem;min-height:260px;transition:transform .25s, box-shadow .25s;box-shadow:0 6px 0 var(--navy)}
   .town:hover{transform:translateY(-6px);box-shadow:0 12px 0 var(--blue)}
   .town__photo{aspect-ratio:4/3;border-radius:18px;margin:-.5rem -.5rem 0;padding:.5rem}
@@ -584,8 +584,8 @@
     .deco{display:none}
     .ps__arrow{top:50%;rotate:90deg}
     .nav__logo img{height:30px}
-    .sticker--a{left:0}.sticker--b{right:0}.sticker--c{left:0;top:16%}
-    .badge-spin{width:92px;height:92px}
+    .sticker--a{right:0;top:3%}.sticker--b{right:0}.sticker--c{left:0;top:3%}
+    .badge-spin{width:92px;height:92px;margin-left:-46px}
     .value p{padding-left:1.4rem}
     .mv__card{min-height:auto;gap:2rem}
     .gallery__track{--cw:58vw}
@@ -603,8 +603,8 @@
 <!-- Announcement -->
 <div class="ticker" aria-hidden="true">
   <div class="ticker__track">
-    <span>Ticul</span><span>Oxkutzcab</span><span>Peto</span><span>Análisis para tu bienestar</span><span>Resultados confiables</span><span>Trato humano</span>
-    <span>Ticul</span><span>Oxkutzcab</span><span>Peto</span><span>Análisis para tu bienestar</span><span>Resultados confiables</span><span>Trato humano</span>
+    <span>Ticul</span><span>Oxkutzcab</span><span>Análisis para tu bienestar</span><span>Resultados confiables</span><span>Trato humano</span>
+    <span>Ticul</span><span>Oxkutzcab</span><span>Análisis para tu bienestar</span><span>Resultados confiables</span><span>Trato humano</span>
   </div>
 </div>
 
@@ -716,7 +716,6 @@
       </figure>
       <div class="sticker sticker--a"><b>+5,000</b>pacientes<br>felices</div>
       <div class="sticker sticker--c"><b>+20</b>puntos a los<br>que llegamos</div>
-      <div class="sticker sticker--b"><b>3</b>sucursales<br>en Yucatán</div>
       <svg class="badge-spin" viewBox="0 0 120 120">
         <circle cx="60" cy="60" r="58" fill="#cc33cc" stroke="#103587" stroke-width="3"/>
         <defs><path id="circ" d="M60 60m-42 0a42 42 0 1 1 84 0a42 42 0 1 1-84 0"/></defs>
@@ -807,7 +806,7 @@
     </div>
     <div class="stats">
       <p class="stats__title reveal">Hoy, nuestros resultados nos respaldan</p>
-      <div class="stat reveal pop"><span class="stat__ico msr" aria-hidden="true">location_on</span><span class="stat__num" data-count="3">0</span><span class="stat__label">sucursales en operación</span></div>
+      <div class="stat reveal pop"><span class="stat__ico msr" aria-hidden="true">location_on</span><span class="stat__num" data-count="2">0</span><span class="stat__label">sucursales en operación</span></div>
       <div class="stat reveal pop d1"><span class="stat__ico msr" aria-hidden="true">groups</span><span class="stat__num" data-count="5000" data-prefix="+">0</span><span class="stat__label">pacientes atendidos</span></div>
       <div class="stat reveal pop d2"><span class="stat__ico msr" aria-hidden="true">trending_up</span><span class="stat__num" data-count="25" data-suffix="%">0</span><span class="stat__label">crecimiento anual sostenido</span></div>
       <div class="stat reveal pop d3"><span class="stat__ico msr" aria-hidden="true">diversity_3</span><span class="stat__num" data-count="8000" data-prefix="+">0</span><span class="stat__label">personas en nuestra comunidad</span></div>
@@ -1094,7 +1093,7 @@
         <h2 class="display reveal d1">Estamos <span>cerca</span> de ti</h2>
       </div>
       <div class="reveal d2">
-        <p>Tres sucursales en el sur de Yucatán y servicio hasta donde estés. Agenda por WhatsApp; tus resultados llegan por la tarde vía WhatsApp o en físico si lo prefieres.</p>
+        <p>Dos sucursales en el sur de Yucatán y servicio hasta donde estés. Agenda por WhatsApp; tus resultados llegan por la tarde vía WhatsApp o en físico si lo prefieres.</p>
         <a class="call" href="tel:+529971251007"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></i>¿Prefieres llamar? <b>997 125 1007</b></a>
       </div>
     </div>
@@ -1128,6 +1127,7 @@
           <a href="https://share.google/mQWrpxOisLAjBNYnq" target="_blank" rel="noopener">Cómo llegar →</a>
         </div>
       </article>
+      <!-- Sucursal Peto: oculta por ahora (no está operando). Para reactivarla, quitar este comentario y volver la grilla a 3 columnas.
       <article class="town reveal pop d2">
         <figure class="ph town__photo"><img src="assets/fotos/sucursal-peto.webp" alt="Fachada de la sucursal Inovalab Peto" loading="lazy" decoding="async" style="object-position:50% 35%"></figure>
         <div class="town__pin"><svg viewBox="0 0 24 24" fill="#103587"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div>
@@ -1137,6 +1137,7 @@
           <a href="https://share.google/lNYpVdPl3ni6xdniT" target="_blank" rel="noopener">Cómo llegar →</a>
         </div>
       </article>
+      -->
     </div>
     <article class="soon reveal pop">
       <figure class="ph soon__photo"><img src="assets/fotos/sucursal-merida-pronto.jpg" alt="Sucursal Mérida, ¡muy pronto!" loading="lazy" decoding="async"></figure>
@@ -1294,7 +1295,7 @@
       <div>
         <h4>Sucursales</h4>
         <ul>
-          <li>Ticul</li><li>Oxkutzcab</li><li>Peto</li>
+          <li>Ticul</li><li>Oxkutzcab</li>
         </ul>
         <h4 style="margin-top:1.6rem">Contacto</h4>
         <ul>
@@ -1309,7 +1310,7 @@
     </div>
     <div class="foot__bottom">
       <span>© <span id="yr">2026</span> Inovalab · Análisis para tu bienestar</span>
-      <span>Ticul · Oxkutzcab · Peto — Yucatán</span>
+      <span>Ticul · Oxkutzcab — Yucatán</span>
     </div>
   </div>
 </footer>
@@ -1461,8 +1462,8 @@
     const wa = 'https://wa.me/529971251007?text=';
     const places = [
       { name: 'Ticul', at: [20.3945996, -89.5362132], kind: 'both', side: 'left', addr: 'Calle 28 x 27 y 29, Centro', maps: 'https://maps.app.goo.gl/VWRM7dNx7rCB385P8' },
-      { name: 'Oxkutzcab', at: [20.304822, -89.4189584], kind: 'both', side: 'bottom', addr: 'Calle 52 x 47 y 49, Centro', maps: 'https://share.google/mQWrpxOisLAjBNYnq' },
-      { name: 'Peto', at: [20.1243796, -88.92481], kind: 'branch', side: 'top', addr: 'Calle 35 x 32 y 34, Centro', maps: 'https://share.google/lNYpVdPl3ni6xdniT' }
+      { name: 'Oxkutzcab', at: [20.304822, -89.4189584], kind: 'both', side: 'bottom', addr: 'Calle 52 x 47 y 49, Centro', maps: 'https://share.google/mQWrpxOisLAjBNYnq' }
+      // Peto oculta por ahora: { name: 'Peto', at: [20.1243796, -88.92481], kind: 'branch', side: 'top', addr: 'Calle 35 x 32 y 34, Centro', maps: 'https://share.google/lNYpVdPl3ni6xdniT' }
     ];
     // home-service places from the client's list, placed on their OpenStreetMap points: [name, lat, lng, zone]
     const zones = ['Ticul, Oxkutzcab, Maní y alrededores', 'Mérida dentro del Periférico', 'Mérida fuera del Periférico y alrededores'];
